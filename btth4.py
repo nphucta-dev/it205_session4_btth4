@@ -1,6 +1,11 @@
 luckyNumber = 79
+count = 1
 while True:
-    number = int(input("Lượt đoán số 1 - Nhập số của bạn: "))
+    if count > 5:
+        print("Bạn đã hết lượt chơi chúc bạn may mắn lần sau\n")
+        break
+    number = int(input("Lượt đoán số " + str(count) + " - Nhập số của bạn: "))
+    count += 1
     if number == luckyNumber:
         print("Chúc mừng! Bạn đã đoán chính xác mã số may mắn")
         break
